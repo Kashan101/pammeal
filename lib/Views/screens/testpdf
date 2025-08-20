@@ -1,0 +1,53 @@
+//  pdf.addPage(pw.MultiPage(
+//       pageFormat: PdfPageFormat.undefined,
+//       build: (context) => [
+//         pw.Column(children: [
+//           pw.Row(mainAxisAlignment: pw.MainAxisAlignment.center, children: [
+//             pw.Container(
+//               alignment: pw.Alignment.center,
+//               child: Image(
+//                 pw.MemoryImage(
+//                   assetImage,
+//                 ),
+//                 height: 20,
+//               ),
+//             ),
+//             pw.SizedBox(width: 10),
+//             pw.Column(
+//                 crossAxisAlignment: pw.CrossAxisAlignment.start,
+//                 children: [
+//                   pw.Text('PamMeal',
+//                       style: pw.TextStyle(
+//                         fontSize: 25,
+//                         color: PdfColor.fromInt(0xffD70F64),
+//                       )),
+//                   pw.Text('PamMeal Iss richtig, behalte dein Herz fur Kinder',
+//                       style: pw.TextStyle(
+//                         fontSize: 5,
+//                         color: PdfColor.fromInt(0xffD70F64),
+//                       )),
+//                 ])
+//           ]),
+//           // pw.SizedBox(
+//           //   height: 20,
+//           // ),
+          
+//         ]),
+//         // SizedBox(height: 20),
+//         // buildHeader(invoice),
+//         // SizedBox(height: 1 * PdfPageFormat.cm),
+//         // buildTitle(invoice),
+//         // SizedBox(height: 1 * PdfPageFormat.cm),
+//         // buildInvoice(invoice),
+//         // Divider(),
+//         // buildTotal(invoice),
+//         // Container(
+//         //   height: 100,
+//         //   width: 100,
+//         //   child: BarcodeWidget(barcode: Barcode.qrCode(), data: '#123jd'
+//         //       // invoice.info.orderId!,
+//         //       ),
+//         // )
+//       ],
+//       // footer: (context) => buildFooter(invoice),
+//     ));
